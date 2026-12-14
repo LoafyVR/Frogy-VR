@@ -1,0 +1,17 @@
+{
+  "name": "frogy",
+  "version": "20.2.0",
+  "private": true,
+  "description": "Frogy v20.2: v20.1 VR/PC plus Claude rigged survivor with blinking, talking and tongue jiggle",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-all.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
