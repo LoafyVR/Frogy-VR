@@ -1,0 +1,17 @@
+{
+  "name": "frogy",
+  "version": "21.0.0",
+  "private": true,
+  "description": "Frogy v21: verified v20.4 movement plus avatar visibility, multiplayer aftermath, physical blood and lobby timers",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-all.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
