@@ -1,0 +1,17 @@
+{
+  "name": "frogy",
+  "version": "23.0.0",
+  "private": true,
+  "description": "Frogy v23: mutant monster GLB, location-based combat, first-person torso, mic opt-in, remote interpolation",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-all.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
